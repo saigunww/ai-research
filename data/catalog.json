@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "categories": [
     {
       "id": "life",
@@ -104,7 +104,7 @@
           "科研表達"
         ]
       },
-      "updatedAt": "2026-12-10"
+      "updatedAt": "2026-12-11"
     },
     {
       "id": "immunoinformatics",
@@ -1424,7 +1424,7 @@
           "多任務學習"
         ]
       },
-      "updatedAt": "2026-12-10"
+      "updatedAt": "2026-12-11"
     },
     {
       "id": "rbp-rna-regulation",
@@ -1464,7 +1464,7 @@
           "生物資訊"
         ]
       },
-      "updatedAt": "2026-12-10"
+      "updatedAt": "2026-12-11"
     },
     {
       "id": "mirna-gene-regulation",
