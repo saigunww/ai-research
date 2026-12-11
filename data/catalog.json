@@ -464,7 +464,7 @@
           "問題表達"
         ]
       },
-      "updatedAt": "2026-11-12"
+      "updatedAt": "2026-12-11"
     },
     {
       "id": "health-data",
@@ -1344,7 +1344,7 @@
           "模型評價"
         ]
       },
-      "updatedAt": "2026-11-21"
+      "updatedAt": "2026-12-11"
     },
     {
       "id": "mrna-stability-ai",
@@ -1384,7 +1384,7 @@
           "模型比較"
         ]
       },
-      "updatedAt": "2026-11-21"
+      "updatedAt": "2026-12-11"
     },
     {
       "id": "rna-structure-translation",
@@ -1504,7 +1504,7 @@
           "證據分析"
         ]
       },
-      "updatedAt": "2026-12-10"
+      "updatedAt": "2026-12-11"
     },
     {
       "id": "rna-modification",
@@ -1705,6 +1705,206 @@
         ]
       },
       "updatedAt": "2026-11-21"
+    },
+    {
+      "id": "gene-expression-mrna-stability",
+      "category": "life",
+      "stage": "proposal",
+      "title": {
+        "en": "Gene expression & mRNA stability prediction",
+        "ja": "遺伝子発現量と mRNA 安定性予測",
+        "zh-CN": "基因表达量与 mRNA 稳定性预测",
+        "zh-TW": "基因表達量與 mRNA 穩定性預測"
+      },
+      "summary": {
+        "en": "Examine how gene expression data can inform sequence-based predictions of mRNA stability. Compare models while considering missing data and the fact that expression and stability are related rather than independent measures.",
+        "ja": "遺伝子発現量が配列に基づく mRNA 安定性予測にどう役立つかを考えます。欠測や、発現量と安定性が独立した指標ではない点に注意しながらモデルを比較します。",
+        "zh-CN": "研究基因表达量如何用于基于序列的 mRNA 稳定性预测。比较模型时考虑数据缺失，以及表达量与稳定性并非相互独立的测量。",
+        "zh-TW": "研究基因表達量如何用於基於序列的 mRNA 穩定性預測。比較模型時考慮資料缺失，以及表達量與穩定性並非相互獨立的測量。"
+      },
+      "tags": {
+        "en": [
+          "mRNA stability",
+          "Gene expression",
+          "Model evaluation"
+        ],
+        "ja": [
+          "mRNA 安定性",
+          "遺伝子発現",
+          "モデル評価"
+        ],
+        "zh-CN": [
+          "mRNA稳定性",
+          "基因表达",
+          "模型评价"
+        ],
+        "zh-TW": [
+          "mRNA穩定性",
+          "基因表達",
+          "模型評估"
+        ]
+      },
+      "updatedAt": "2026-12-11"
+    },
+    {
+      "id": "mirna-mrna-stability-prediction",
+      "category": "life",
+      "stage": "proposal",
+      "title": {
+        "en": "MicroRNA evidence & mRNA stability prediction",
+        "ja": "マイクロ RNA の証拠と mRNA 安定性予測",
+        "zh-CN": "微小 RNA 证据与 mRNA 稳定性预测",
+        "zh-TW": "微小 RNA 證據與 mRNA 穩定性預測"
+      },
+      "summary": {
+        "en": "Examine whether microRNA binding evidence can inform sequence-based predictions of mRNA stability. Compare ways of representing the evidence while considering detection bias, gene expression and the limits of adjustment.",
+        "ja": "マイクロ RNA の結合に関する証拠が、配列に基づく mRNA 安定性予測に役立つかを考えます。検出の偏りや遺伝子発現、補正の限界に注意しながら、証拠の表現方法を比較します。",
+        "zh-CN": "研究微小 RNA 结合证据能否为基于序列的 mRNA 稳定性预测提供信息。比较证据的表示方式，并考虑检测偏差、基因表达量和校正的局限。",
+        "zh-TW": "研究微小 RNA 結合證據能否為基於序列的 mRNA 穩定性預測提供資訊。比較證據的表達方式，並考慮偵測偏差、基因表達量和校正的限制。"
+      },
+      "tags": {
+        "en": [
+          "MicroRNA",
+          "mRNA stability",
+          "Detection bias"
+        ],
+        "ja": [
+          "マイクロ RNA",
+          "mRNA 安定性",
+          "検出の偏り"
+        ],
+        "zh-CN": [
+          "微小RNA",
+          "mRNA稳定性",
+          "检测偏差"
+        ],
+        "zh-TW": [
+          "微小RNA",
+          "mRNA穩定性",
+          "偵測偏差"
+        ]
+      },
+      "updatedAt": "2026-12-11"
+    },
+    {
+      "id": "regional-bias-language-models",
+      "category": "society",
+      "stage": "proposal",
+      "title": {
+        "en": "Regional bias in language models",
+        "ja": "言語モデルにおける地域バイアス",
+        "zh-CN": "语言模型中的地域偏见",
+        "zh-TW": "語言模型中的地域偏見"
+      },
+      "summary": {
+        "en": "Examine regional bias in language-model responses using social-bias question answering. Develop skills in evaluating model behavior and interpreting the limits of bias measurements.",
+        "ja": "社会的偏見に関する質問応答を通じて、言語モデルの回答に現れる地域バイアスを調べます。モデルの振る舞いを評価し、偏りの測定限界を解釈する力を養います。",
+        "zh-CN": "通过社会偏见问答研究语言模型回答中的地域偏见，学习评价模型行为并理解偏见测量的局限。",
+        "zh-TW": "透過社會偏見問答研究語言模型回答中的地域偏見，學習評估模型行為並理解偏見測量的限制。"
+      },
+      "tags": {
+        "en": [
+          "Language models",
+          "Regional bias",
+          "Model evaluation"
+        ],
+        "ja": [
+          "言語モデル",
+          "地域バイアス",
+          "モデル評価"
+        ],
+        "zh-CN": [
+          "语言模型",
+          "地域偏见",
+          "模型评价"
+        ],
+        "zh-TW": [
+          "語言模型",
+          "地域偏見",
+          "模型評估"
+        ]
+      },
+      "updatedAt": "2026-12-11"
+    },
+    {
+      "id": "cat-vocalization-context",
+      "category": "life",
+      "stage": "proposal",
+      "title": {
+        "en": "Cat vocalizations & recording context",
+        "ja": "猫の鳴き声と録音時の状況",
+        "zh-CN": "猫叫声与录制情境",
+        "zh-TW": "貓叫聲與錄製情境"
+      },
+      "summary": {
+        "en": "Explore whether audio models can classify the recording contexts of cat vocalizations. Learn signal analysis and model evaluation while recognizing that context labels do not directly establish an animal's emotional state.",
+        "ja": "音声モデルで猫の鳴き声の録音時の状況を分類できるかを調べます。状況ラベルが動物の感情を直接示すものではない点を踏まえ、信号解析とモデル評価を学びます。",
+        "zh-CN": "研究音频模型能否分类猫叫声的录制情境，学习信号分析与模型评价，并注意情境标签不能直接确定动物的情绪状态。",
+        "zh-TW": "研究音訊模型能否分類貓叫聲的錄製情境，學習訊號分析與模型評估，並注意情境標籤不能直接確定動物的情緒狀態。"
+      },
+      "tags": {
+        "en": [
+          "Animal vocalizations",
+          "Audio classification",
+          "Model evaluation"
+        ],
+        "ja": [
+          "動物の鳴き声",
+          "音声分類",
+          "モデル評価"
+        ],
+        "zh-CN": [
+          "动物叫声",
+          "音频分类",
+          "模型评价"
+        ],
+        "zh-TW": [
+          "動物叫聲",
+          "音訊分類",
+          "模型評估"
+        ]
+      },
+      "updatedAt": "2026-12-11"
+    },
+    {
+      "id": "molecular-science-video-generation",
+      "category": "computing",
+      "stage": "proposal",
+      "title": {
+        "en": "Generative video for molecular science visualization",
+        "ja": "分子科学の可視化に向けた動画生成",
+        "zh-CN": "分子科学可视化的视频生成",
+        "zh-TW": "分子科學視覺化的影片生成"
+      },
+      "summary": {
+        "en": "Explore how generative video models represent molecular processes in science communication. Assess motion and temporal consistency while recognizing that generated visuals are not molecular dynamics simulations.",
+        "ja": "生成動画モデルが分子過程を科学コミュニケーションでどう表現するかを考えます。動きや時間的一貫性を評価し、生成映像が分子動力学シミュレーションではないことを理解します。",
+        "zh-CN": "探索生成视频模型如何在科普中呈现分子过程，评价动作和时间一致性，并理解生成画面并非分子动力学模拟。",
+        "zh-TW": "探索生成影片模型如何在科普中呈現分子過程，評估動作和時間一致性，並理解生成畫面並非分子動力學模擬。"
+      },
+      "tags": {
+        "en": [
+          "Generative video",
+          "Science visualization",
+          "Model evaluation"
+        ],
+        "ja": [
+          "動画生成",
+          "科学の可視化",
+          "モデル評価"
+        ],
+        "zh-CN": [
+          "视频生成",
+          "科学可视化",
+          "模型评价"
+        ],
+        "zh-TW": [
+          "影片生成",
+          "科學視覺化",
+          "模型評估"
+        ]
+      },
+      "updatedAt": "2026-12-11"
     }
   ],
   "honors": [
