@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "categories": [
     {
       "id": "life",
@@ -1744,7 +1744,7 @@
           "模型評估"
         ]
       },
-      "updatedAt": "2026-12-11"
+      "updatedAt": "2026-12-12"
     },
     {
       "id": "mirna-mrna-stability-prediction",
@@ -1784,7 +1784,7 @@
           "偵測偏差"
         ]
       },
-      "updatedAt": "2026-12-11"
+      "updatedAt": "2026-12-12"
     },
     {
       "id": "regional-bias-language-models",
