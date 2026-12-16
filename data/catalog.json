@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-16",
   "categories": [
     {
       "id": "life",
@@ -1905,6 +1905,86 @@
         ]
       },
       "updatedAt": "2026-12-11"
+    },
+    {
+      "id": "retail-stockouts-sales-forecasting",
+      "category": "economics",
+      "stage": "proposal",
+      "title": {
+        "en": "Retail stockouts & sales forecasting",
+        "ja": "小売店の品切れと販売予測",
+        "zh-CN": "零售缺货与销量预测",
+        "zh-TW": "零售缺貨與銷量預測"
+      },
+      "summary": {
+        "en": "Examine whether past stockout records help predict observable sales and inform inventory decisions. Compare forecasts and consider that sales records alone cannot reveal demand lost during stockouts.",
+        "ja": "過去の品切れ記録が実際に観測される販売数量の予測や在庫判断に役立つかを調べます。予測方法を比較し、販売記録だけでは品切れ中の失われた需要を把握できない点を考えます。",
+        "zh-CN": "研究历史缺货记录能否帮助预测可观察销量并支持备货决策，学习比较预测方法。缺货期间未满足的需求无法仅凭销售记录确定。",
+        "zh-TW": "研究歷史缺貨紀錄能否幫助預測可觀察銷量並支援備貨決策，學習比較預測方法。缺貨期間未滿足的需求無法僅憑銷售紀錄確定。"
+      },
+      "tags": {
+        "en": [
+          "Retail forecasting",
+          "Stockouts",
+          "Inventory decisions"
+        ],
+        "ja": [
+          "販売予測",
+          "品切れ",
+          "在庫判断"
+        ],
+        "zh-CN": [
+          "销量预测",
+          "缺货",
+          "库存决策"
+        ],
+        "zh-TW": [
+          "銷量預測",
+          "缺貨",
+          "庫存決策"
+        ]
+      },
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "bike-sharing-customer-segmentation-forecasting",
+      "category": "economics",
+      "stage": "proposal",
+      "title": {
+        "en": "Bike-sharing customer segments & ride forecasting",
+        "ja": "シェアサイクルの顧客層と利用回数予測",
+        "zh-CN": "共享单车客群与骑行量预测",
+        "zh-TW": "共享單車客群與騎乘次數預測"
+      },
+      "summary": {
+        "en": "Examine whether forecasts of casual users' rides can help select times for membership promotion, comparing them with simpler scheduling methods. Ride counts alone do not establish advertising exposure or membership conversions.",
+        "ja": "一時利用者の利用回数の予測が会員向けの宣伝時間帯の選択に役立つか、単純な選択方法と比較して考えます。利用回数だけでは、広告への接触や会員登録を把握できません。",
+        "zh-CN": "研究临时用户骑行量预测能否帮助选择会员推广时段，并与简单的选时方法进行比较。骑行次数本身不能确定广告触达或会员转化。",
+        "zh-TW": "研究臨時使用者騎乘次數的預測能否協助選擇會員推廣時段，並與簡單的選時方法進行比較。騎乘次數本身無法確定廣告觸及或會員轉換。"
+      },
+      "tags": {
+        "en": [
+          "Customer segmentation",
+          "Ride forecasting",
+          "Marketing decisions"
+        ],
+        "ja": [
+          "顧客層の分析",
+          "利用回数予測",
+          "マーケティング"
+        ],
+        "zh-CN": [
+          "客群细分",
+          "骑行量预测",
+          "营销决策"
+        ],
+        "zh-TW": [
+          "客群細分",
+          "騎乘次數預測",
+          "行銷決策"
+        ]
+      },
+      "updatedAt": "2026-12-16"
     }
   ],
   "honors": [
