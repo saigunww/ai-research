@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "categories": [
     {
       "id": "life",
@@ -1784,7 +1784,7 @@
           "偵測偏差"
         ]
       },
-      "updatedAt": "2026-12-12"
+      "updatedAt": "2026-12-17"
     },
     {
       "id": "regional-bias-language-models",
