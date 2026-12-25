@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-25",
   "categories": [
     {
       "id": "life",
@@ -264,7 +264,7 @@
           "研究倫理"
         ]
       },
-      "updatedAt": "2026-11-12"
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "animal-ai",
@@ -304,7 +304,7 @@
           "AI 素養"
         ]
       },
-      "updatedAt": "2026-11-12"
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "robotics-vision",
@@ -344,7 +344,7 @@
           "觀察分析"
         ]
       },
-      "updatedAt": "2026-11-12"
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "synthetic-biology",
@@ -504,7 +504,7 @@
           "文獻理解"
         ]
       },
-      "updatedAt": "2026-11-12"
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "economics-data",
@@ -544,7 +544,7 @@
           "證據表達"
         ]
       },
-      "updatedAt": "2026-11-21"
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "psychology-emotion-ai",
@@ -584,7 +584,7 @@
           "批判思考"
         ]
       },
-      "updatedAt": "2026-11-21"
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "visual-recognition",
@@ -624,7 +624,7 @@
           "計算思維"
         ]
       },
-      "updatedAt": "2026-11-21"
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "retrieval-augmented-qa",
@@ -664,7 +664,7 @@
           "計算思維"
         ]
       },
-      "updatedAt": "2026-11-21"
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "recommendation-systems",
@@ -704,7 +704,7 @@
           "計算思維"
         ]
       },
-      "updatedAt": "2026-11-21"
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "language-model-adaptation",
@@ -744,7 +744,7 @@
           "計算思維"
         ]
       },
-      "updatedAt": "2026-11-21"
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "ai-employment",
@@ -784,7 +784,7 @@
           "批判思考"
         ]
       },
-      "updatedAt": "2026-11-21"
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "regional-economics",
@@ -824,7 +824,7 @@
           "證據分析"
         ]
       },
-      "updatedAt": "2026-11-21"
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "industry-clusters",
@@ -864,7 +864,7 @@
           "證據分析"
         ]
       },
-      "updatedAt": "2026-11-21"
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "digital-economy-demand",
@@ -904,7 +904,7 @@
           "證據分析"
         ]
       },
-      "updatedAt": "2026-11-21"
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "policy-text-analysis",
@@ -944,7 +944,7 @@
           "證據分析"
         ]
       },
-      "updatedAt": "2026-11-21"
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "institutions-development",
@@ -984,7 +984,7 @@
           "證據分析"
         ]
       },
-      "updatedAt": "2026-11-21"
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "medical-ct-ai",
@@ -1344,7 +1344,7 @@
           "模型評價"
         ]
       },
-      "updatedAt": "2026-12-11"
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "mrna-stability-ai",
@@ -1944,7 +1944,7 @@
           "庫存決策"
         ]
       },
-      "updatedAt": "2026-12-16"
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "bike-sharing-customer-segmentation-forecasting",
@@ -1984,7 +1984,7 @@
           "行銷決策"
         ]
       },
-      "updatedAt": "2026-12-16"
+      "updatedAt": "2026-12-25"
     }
   ],
   "honors": [
