@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "categories": [
     {
       "id": "life",
@@ -624,7 +624,7 @@
           "計算思維"
         ]
       },
-      "updatedAt": "2026-12-25"
+      "updatedAt": "2026-12-26"
     },
     {
       "id": "retrieval-augmented-qa",
@@ -664,7 +664,7 @@
           "計算思維"
         ]
       },
-      "updatedAt": "2026-12-25"
+      "updatedAt": "2026-12-26"
     },
     {
       "id": "recommendation-systems",
@@ -704,7 +704,7 @@
           "計算思維"
         ]
       },
-      "updatedAt": "2026-12-25"
+      "updatedAt": "2026-12-26"
     },
     {
       "id": "language-model-adaptation",
@@ -744,7 +744,7 @@
           "計算思維"
         ]
       },
-      "updatedAt": "2026-12-25"
+      "updatedAt": "2026-12-26"
     },
     {
       "id": "ai-employment",
@@ -784,7 +784,7 @@
           "批判思考"
         ]
       },
-      "updatedAt": "2026-12-25"
+      "updatedAt": "2026-12-26"
     },
     {
       "id": "regional-economics",
@@ -824,7 +824,7 @@
           "證據分析"
         ]
       },
-      "updatedAt": "2026-12-25"
+      "updatedAt": "2026-12-26"
     },
     {
       "id": "industry-clusters",
@@ -864,7 +864,7 @@
           "證據分析"
         ]
       },
-      "updatedAt": "2026-12-25"
+      "updatedAt": "2026-12-26"
     },
     {
       "id": "digital-economy-demand",
@@ -904,7 +904,7 @@
           "證據分析"
         ]
       },
-      "updatedAt": "2026-12-25"
+      "updatedAt": "2026-12-26"
     },
     {
       "id": "policy-text-analysis",
@@ -944,7 +944,7 @@
           "證據分析"
         ]
       },
-      "updatedAt": "2026-12-25"
+      "updatedAt": "2026-12-26"
     },
     {
       "id": "institutions-development",
@@ -984,7 +984,7 @@
           "證據分析"
         ]
       },
-      "updatedAt": "2026-12-25"
+      "updatedAt": "2026-12-26"
     },
     {
       "id": "medical-ct-ai",
@@ -1344,7 +1344,7 @@
           "模型評價"
         ]
       },
-      "updatedAt": "2026-12-25"
+      "updatedAt": "2026-12-26"
     },
     {
       "id": "mrna-stability-ai",
@@ -1824,7 +1824,7 @@
           "模型評估"
         ]
       },
-      "updatedAt": "2026-12-11"
+      "updatedAt": "2026-12-26"
     },
     {
       "id": "cat-vocalization-context",
@@ -1864,7 +1864,7 @@
           "模型評估"
         ]
       },
-      "updatedAt": "2026-12-11"
+      "updatedAt": "2026-12-26"
     },
     {
       "id": "molecular-science-video-generation",
@@ -1944,7 +1944,7 @@
           "庫存決策"
         ]
       },
-      "updatedAt": "2026-12-25"
+      "updatedAt": "2026-12-26"
     },
     {
       "id": "bike-sharing-customer-segmentation-forecasting",
@@ -1984,7 +1984,607 @@
           "行銷決策"
         ]
       },
-      "updatedAt": "2026-12-25"
+      "updatedAt": "2026-12-26"
+    },
+    {
+      "id": "enzyme-function-sequence-structure",
+      "category": "life",
+      "stage": "proposal",
+      "title": {
+        "en": "Enzyme function prediction from sequence and structure",
+        "ja": "配列と構造に基づく酵素機能の予測",
+        "zh-CN": "基于序列与结构的酶功能预测",
+        "zh-TW": "基於序列與結構的酵素功能預測"
+      },
+      "summary": {
+        "en": "Examine whether protein sequence and structure help identify enzymes that catalyze the same reaction, especially when their sequences differ. Compare prediction methods while considering false positives, missed candidates and evaluation criteria.",
+        "ja": "配列が似ていない場合も含め、タンパク質の配列と構造から同じ反応を触媒する酵素を見分けられるかを考えます。誤検出や見逃し、評価指標に注意して予測方法を比較します。",
+        "zh-CN": "研究蛋白质序列与结构能否帮助识别催化相同反应的酶，特别是序列相似度较低时的情况。比较预测方法，并考虑误报、漏检和评价指标。",
+        "zh-TW": "研究蛋白質序列與結構能否協助辨識催化相同反應的酵素，尤其是序列相似度較低時的情況。比較預測方法，並考慮誤報、漏檢和評估指標。"
+      },
+      "tags": {
+        "en": [
+          "Enzymes",
+          "Protein structure",
+          "Model evaluation"
+        ],
+        "ja": [
+          "酵素",
+          "タンパク質構造",
+          "モデル評価"
+        ],
+        "zh-CN": [
+          "酶",
+          "蛋白质结构",
+          "模型评价"
+        ],
+        "zh-TW": [
+          "酵素",
+          "蛋白質結構",
+          "模型評估"
+        ]
+      },
+      "updatedAt": "2026-12-26"
+    },
+    {
+      "id": "molecular-stereochemistry-image-recognition",
+      "category": "computing",
+      "stage": "proposal",
+      "title": {
+        "en": "AI recognition of molecular stereochemistry",
+        "ja": "分子の立体化学に関する AI 画像認識",
+        "zh-CN": "分子立体化学的 AI 图像识别",
+        "zh-TW": "分子立體化學的 AI 影像辨識"
+      },
+      "summary": {
+        "en": "Examine whether image models distinguish changes in molecular stereochemistry from changes in how a structure is drawn. Practice evaluating recognition errors and cases where a drawing lacks sufficient information.",
+        "ja": "画像モデルが分子の立体配置の違いと構造式の描き方の違いを区別できるかを調べます。認識の誤りや図から判断できない場合の評価を学びます。",
+        "zh-CN": "研究图像模型能否区分分子立体构型的变化与结构画法的变化，学习评价识别错误和图示信息不足的情况。",
+        "zh-TW": "研究影像模型能否區分分子立體構型的變化與結構畫法的變化，學習評估辨識錯誤和圖示資訊不足的情況。"
+      },
+      "tags": {
+        "en": [
+          "Stereochemistry",
+          "Image recognition",
+          "Model evaluation"
+        ],
+        "ja": [
+          "立体化学",
+          "画像認識",
+          "モデル評価"
+        ],
+        "zh-CN": [
+          "立体化学",
+          "图像识别",
+          "模型评价"
+        ],
+        "zh-TW": [
+          "立體化學",
+          "影像辨識",
+          "模型評估"
+        ]
+      },
+      "updatedAt": "2026-12-26"
+    },
+    {
+      "id": "vanillin-synthesis-carbon-mapping",
+      "category": "life",
+      "stage": "proposal",
+      "title": {
+        "en": "Carbon mapping in vanillin synthesis",
+        "ja": "バニリン合成における炭素原子の追跡",
+        "zh-CN": "香兰素合成中的碳原子追踪",
+        "zh-TW": "香蘭素合成中的碳原子追蹤"
+      },
+      "summary": {
+        "en": "Trace the origin of carbon atoms across vanillin synthesis routes using reaction structures and atom mapping. Compare interpretations and consider where structural information alone cannot establish an atom's path.",
+        "ja": "反応構造と原子マッピングを用いて、バニリンの合成経路における炭素原子の由来をたどります。解釈を比較し、構造情報だけでは原子の行方を確定できない場合を考えます。",
+        "zh-CN": "利用反应结构与原子配对追踪香兰素合成路线中的碳原子来源，比较不同解释，并辨别仅凭结构信息无法确定原子去向的情况。",
+        "zh-TW": "利用反應結構與原子配對追蹤香蘭素合成路徑中的碳原子來源，比較不同解釋，並辨別僅憑結構資訊無法確定原子去向的情況。"
+      },
+      "tags": {
+        "en": [
+          "Organic synthesis",
+          "Atom mapping",
+          "Evidence analysis"
+        ],
+        "ja": [
+          "有機合成",
+          "原子マッピング",
+          "根拠の分析"
+        ],
+        "zh-CN": [
+          "有机合成",
+          "原子配对",
+          "证据分析"
+        ],
+        "zh-TW": [
+          "有機合成",
+          "原子配對",
+          "證據分析"
+        ]
+      },
+      "updatedAt": "2026-12-26"
+    },
+    {
+      "id": "terpene-reaction-barrier-comparison",
+      "category": "life",
+      "stage": "proposal",
+      "title": {
+        "en": "Computational comparison of terpene reaction barriers",
+        "ja": "テルペン反応のエネルギー障壁の計算比較",
+        "zh-CN": "萜类反应能垒的计算比较",
+        "zh-TW": "萜類反應能障的計算比較"
+      },
+      "summary": {
+        "en": "Compare machine-learning and quantum-chemical estimates of reaction barriers and transition-state structures in terpene synthesis. Examine how stepwise differences can be obscured by averages and why calculated agreement alone does not establish reaction rates.",
+        "ja": "テルペン合成の反応障壁と遷移状態の構造について、機械学習と量子化学の計算を比較します。平均値に隠れる段階ごとの差や、計算の一致だけでは反応速度を確定できない点を考えます。",
+        "zh-CN": "比较机器学习与量子化学对萜类合成反应能垒和过渡态结构的计算。分析平均值可能掩盖的逐步差异，并理解计算结果接近并不能直接确定反应速率。",
+        "zh-TW": "比較機器學習與量子化學對萜類合成反應能障和過渡態結構的計算。分析平均值可能掩蓋的逐步差異，並理解計算結果接近並不能直接確定反應速率。"
+      },
+      "tags": {
+        "en": [
+          "Terpenes",
+          "Reaction barriers",
+          "Computational chemistry"
+        ],
+        "ja": [
+          "テルペン",
+          "反応障壁",
+          "計算化学"
+        ],
+        "zh-CN": [
+          "萜类",
+          "反应能垒",
+          "计算化学"
+        ],
+        "zh-TW": [
+          "萜類",
+          "反應能障",
+          "計算化學"
+        ]
+      },
+      "updatedAt": "2026-12-26"
+    },
+    {
+      "id": "caffeine-biosynthesis-enzyme-specificity",
+      "category": "life",
+      "stage": "proposal",
+      "title": {
+        "en": "Caffeine biosynthesis and enzyme specificity",
+        "ja": "カフェイン生合成と酵素の特異性",
+        "zh-CN": "咖啡因生物合成与酶的特异性",
+        "zh-TW": "咖啡因生物合成與酵素的特異性"
+      },
+      "summary": {
+        "en": "Explore how methylation positions distinguish reactions in caffeine biosynthesis. Compare molecular structures and enzyme activity evidence while recognizing that a plausible reaction does not by itself identify the enzyme responsible.",
+        "ja": "カフェイン生合成において、メチル化の位置が反応の違いをどう示すかを調べます。分子構造と酵素活性の証拠を比較し、反応を描けるだけでは担当する酵素を特定できない点を考えます。",
+        "zh-CN": "研究甲基化位置如何区分咖啡因生物合成中的反应，比较分子结构与酶活性证据，并理解合理的反应推测本身不能确定相应的酶。",
+        "zh-TW": "研究甲基化位置如何區分咖啡因生物合成中的反應，比較分子結構與酵素活性證據，並理解合理的反應推測本身不能確定相應的酵素。"
+      },
+      "tags": {
+        "en": [
+          "Biosynthesis",
+          "Enzyme specificity",
+          "Methylation"
+        ],
+        "ja": [
+          "生合成",
+          "酵素特異性",
+          "メチル化"
+        ],
+        "zh-CN": [
+          "生物合成",
+          "酶特异性",
+          "甲基化"
+        ],
+        "zh-TW": [
+          "生物合成",
+          "酵素特異性",
+          "甲基化"
+        ]
+      },
+      "updatedAt": "2026-12-26"
+    },
+    {
+      "id": "peptide-synthesis-atom-mapping",
+      "category": "life",
+      "stage": "proposal",
+      "title": {
+        "en": "Atom mapping in peptide synthesis",
+        "ja": "ペプチド合成における原子マッピング",
+        "zh-CN": "肽合成中的原子配对",
+        "zh-TW": "肽合成中的原子配對"
+      },
+      "summary": {
+        "en": "Examine how atom-mapping models identify newly formed bonds in peptide synthesis and how their assignments respond to changes in input representation. Mapping a known product does not independently predict enzyme selectivity.",
+        "ja": "ペプチド合成で新たにできる結合を原子マッピングモデルがどう対応付けるか、入力表現の変化とともに調べます。既知の生成物を用いた対応付けは、酵素の選択性を独立に予測するものではありません。",
+        "zh-CN": "研究原子配对模型如何识别肽合成中新形成的键，以及输入表达变化对配对的影响。已知产物的原子配对不能独立预测酶的选择性。",
+        "zh-TW": "研究原子配對模型如何辨識肽合成中新形成的鍵，以及輸入表達變化對配對的影響。已知產物的原子配對不能獨立預測酵素的選擇性。"
+      },
+      "tags": {
+        "en": [
+          "Peptide synthesis",
+          "Atom mapping",
+          "Model evaluation"
+        ],
+        "ja": [
+          "ペプチド合成",
+          "原子マッピング",
+          "モデル評価"
+        ],
+        "zh-CN": [
+          "肽合成",
+          "原子配对",
+          "模型评价"
+        ],
+        "zh-TW": [
+          "肽合成",
+          "原子配對",
+          "模型評估"
+        ]
+      },
+      "updatedAt": "2026-12-26"
+    },
+    {
+      "id": "enzymatic-sugar-reaction-forecasting",
+      "category": "life",
+      "stage": "proposal",
+      "title": {
+        "en": "Forecasting enzymatic sugar reaction trends",
+        "ja": "酵素による糖反応の推移予測",
+        "zh-CN": "酶催化糖反应的趋势预测",
+        "zh-TW": "酵素催化糖反應的趨勢預測"
+      },
+      "summary": {
+        "en": "Examine how early observations can inform forecasts of enzymatic sugar reaction curves. Compare AI forecasts with simple baselines while accounting for uncertainty in reading the underlying data.",
+        "ja": "酵素による糖反応の初期観測から、その後の曲線をどこまで予測できるかを考えます。元データの読み取りの不確かさに注意し、AI の予測を単純な基準と比較します。",
+        "zh-CN": "研究反应早期观测能在多大程度上支持酶催化糖反应曲线的预测，比较 AI 与简单参照方法，并考虑原始数据读数的不确定性。",
+        "zh-TW": "研究反應早期觀測能在多大程度上支援酵素催化糖反應曲線的預測，比較 AI 與簡單參照方法，並考慮原始資料讀值的不確定性。"
+      },
+      "tags": {
+        "en": [
+          "Enzyme reactions",
+          "Time-series forecasting",
+          "Uncertainty"
+        ],
+        "ja": [
+          "酵素反応",
+          "時系列予測",
+          "不確かさ"
+        ],
+        "zh-CN": [
+          "酶反应",
+          "时序预测",
+          "不确定性"
+        ],
+        "zh-TW": [
+          "酵素反應",
+          "時序預測",
+          "不確定性"
+        ]
+      },
+      "updatedAt": "2026-12-26"
+    },
+    {
+      "id": "enzyme-intermediate-bond-recognition",
+      "category": "life",
+      "stage": "proposal",
+      "title": {
+        "en": "Recognizing bonds in enzyme reaction intermediates",
+        "ja": "酵素反応中間体の結合認識",
+        "zh-CN": "酶反应中间体的化学键识别",
+        "zh-TW": "酵素反應中間體的化學鍵辨識"
+      },
+      "summary": {
+        "en": "Investigate whether image models can recognize temporary covalent bonds in enzyme–sugar structures across viewing angles and with distance information. Assess structural evidence while distinguishing apparent proximity from an established bond.",
+        "ja": "酵素と糖の構造における一時的な共有結合を、画像モデルが視点や原子間距離の情報を踏まえて認識できるかを調べます。見かけの近さと確認された結合を区別し、構造の根拠を評価します。",
+        "zh-CN": "研究图像模型能否在不同视角及距离信息下识别酶与糖之间暂时形成的共价键，学习区分视觉上的接近与有证据支持的成键。",
+        "zh-TW": "研究影像模型能否在不同視角及距離資訊下辨識酵素與糖之間暫時形成的共價鍵，學習區分視覺上的接近與有證據支持的成鍵。"
+      },
+      "tags": {
+        "en": [
+          "Enzyme intermediates",
+          "Molecular structures",
+          "Image recognition"
+        ],
+        "ja": [
+          "酵素中間体",
+          "分子構造",
+          "画像認識"
+        ],
+        "zh-CN": [
+          "酶中间体",
+          "分子结构",
+          "图像识别"
+        ],
+        "zh-TW": [
+          "酵素中間體",
+          "分子結構",
+          "影像辨識"
+        ]
+      },
+      "updatedAt": "2026-12-26"
+    },
+    {
+      "id": "sweet-receptor-structure-prediction",
+      "category": "life",
+      "stage": "proposal",
+      "title": {
+        "en": "Sweet-taste receptor structure prediction and evidence",
+        "ja": "甘味受容体の構造予測と実測の比較",
+        "zh-CN": "甜味受体结构预测与实测比较",
+        "zh-TW": "甜味受體結構預測與實測比較"
+      },
+      "summary": {
+        "en": "Compare predicted and experimentally determined structures of a sweet-taste receptor to examine local model confidence and structural differences. Consider how alignment choices affect comparison and why confidence alone does not establish ligand binding.",
+        "ja": "甘味受容体の予測構造と実測構造を比較し、局所的な予測信頼度と構造の違いを調べます。重ね合わせ方の影響や、信頼度だけではリガンドの結合を確定できない点を考えます。",
+        "zh-CN": "比较甜味受体的预测结构与实测结构，研究局部置信度和结构差异。考虑结构对齐方式的影响，并理解置信度本身不能确定配体结合。",
+        "zh-TW": "比較甜味受體的預測結構與實測結構，研究局部信心度和結構差異。考慮結構對齊方式的影響，並理解信心度本身不能確定配體結合。"
+      },
+      "tags": {
+        "en": [
+          "Sweet-taste receptors",
+          "Protein structures",
+          "Model confidence"
+        ],
+        "ja": [
+          "甘味受容体",
+          "タンパク質構造",
+          "予測信頼度"
+        ],
+        "zh-CN": [
+          "甜味受体",
+          "蛋白质结构",
+          "模型置信度"
+        ],
+        "zh-TW": [
+          "甜味受體",
+          "蛋白質結構",
+          "模型信心度"
+        ]
+      },
+      "updatedAt": "2026-12-26"
+    },
+    {
+      "id": "citrus-flavonoids-sirt1-activity",
+      "category": "life",
+      "stage": "proposal",
+      "title": {
+        "en": "Citrus flavonoids and SIRT1 enzyme activity",
+        "ja": "柑橘フラボノイドと SIRT1 の酵素活性",
+        "zh-CN": "柑橘黄酮与 SIRT1 酶活性",
+        "zh-TW": "柑橘黃酮與 SIRT1 酵素活性"
+      },
+      "summary": {
+        "en": "Examine how related citrus flavonoids may affect SIRT1 activity across different substrates. Compare activity measurements, structural models and interaction evidence while considering the limits of attributing an effect to one chemical group.",
+        "ja": "構造の似た柑橘フラボノイドが、異なる基質に対する SIRT1 の活性にどう関わるかを考えます。活性測定、構造モデル、相互作用の証拠を比較し、効果を特定の化学基に帰する際の限界を検討します。",
+        "zh-CN": "研究结构相近的柑橘黄酮可能如何影响 SIRT1 对不同底物的活性。比较活性测量、结构模型和相互作用证据，并考虑将变化归因于单一化学基团的局限。",
+        "zh-TW": "研究結構相近的柑橘黃酮可能如何影響 SIRT1 對不同受質的活性。比較活性測量、結構模型和交互作用證據，並考慮將變化歸因於單一化學基團的限制。"
+      },
+      "tags": {
+        "en": [
+          "Flavonoids",
+          "Enzyme activity",
+          "Structural biology"
+        ],
+        "ja": [
+          "フラボノイド",
+          "酵素活性",
+          "構造生物学"
+        ],
+        "zh-CN": [
+          "黄酮",
+          "酶活性",
+          "结构生物学"
+        ],
+        "zh-TW": [
+          "黃酮",
+          "酵素活性",
+          "結構生物學"
+        ]
+      },
+      "updatedAt": "2026-12-26"
+    },
+    {
+      "id": "pet-ai-claims-consumer-judgment",
+      "category": "economics",
+      "stage": "proposal",
+      "title": {
+        "en": "Pet AI claims & consumer judgment",
+        "ja": "ペット向け AI の技術的な訴求と消費者の判断",
+        "zh-CN": "宠物 AI 技术宣传与消费者判断",
+        "zh-TW": "寵物 AI 技術宣傳與消費者判斷"
+      },
+      "summary": {
+        "en": "Examine how claims about pet AI relate to technical evidence, user reviews and consumer trust. Practice assessing product information while considering the limits of available evidence.",
+        "ja": "ペット向け AI の技術的な訴求と、技術的根拠、利用者のレビュー、消費者の信頼との関係を考えます。利用可能な根拠の限界を踏まえ、製品情報を評価する力を養います。",
+        "zh-CN": "研究宠物 AI 产品的技术宣传与公开证据、用户评论及消费者信任之间的关系，学习评估产品信息和现有证据的局限。",
+        "zh-TW": "研究寵物 AI 產品的技術宣傳與公開證據、使用者評論及消費者信任之間的關係，學習評估產品資訊和現有證據的限制。"
+      },
+      "tags": {
+        "en": [
+          "Pet AI",
+          "Consumer judgment",
+          "Evidence assessment"
+        ],
+        "ja": [
+          "ペット向け AI",
+          "消費者の判断",
+          "根拠の評価"
+        ],
+        "zh-CN": [
+          "宠物AI",
+          "消费者判断",
+          "证据评估"
+        ],
+        "zh-TW": [
+          "寵物AI",
+          "消費者判斷",
+          "證據評估"
+        ]
+      },
+      "updatedAt": "2026-12-26"
+    },
+    {
+      "id": "text-emotion-valence-prediction",
+      "category": "society",
+      "stage": "proposal",
+      "title": {
+        "en": "Text emotion valence prediction",
+        "ja": "テキストの感情価予測",
+        "zh-CN": "文本情绪效价预测",
+        "zh-TW": "文本情緒效價預測"
+      },
+      "summary": {
+        "en": "Explore whether a model can predict human ratings of emotional valence in English text, including across writing styles and challenging expressions. Learn to analyze prediction errors while recognizing that text ratings do not establish a person's psychological state.",
+        "ja": "英語テキストの感情価について、人による評価をモデルが予測できるかを、文体や判断の難しい表現にも注目して調べます。テキストの評価から人の心理状態は確定できないことを踏まえ、予測誤差を分析します。",
+        "zh-CN": "研究模型能否预测英文文本的人类情绪效价评分，并考察不同文体和复杂表达中的误差。文本评分不能确定一个人的真实心理状态。",
+        "zh-TW": "研究模型能否預測英文文本的人類情緒效價評分，並考察不同文體和複雜表達中的誤差。文本評分不能確定一個人的真實心理狀態。"
+      },
+      "tags": {
+        "en": [
+          "Emotion valence",
+          "Text analysis",
+          "Error analysis"
+        ],
+        "ja": [
+          "感情価",
+          "テキスト分析",
+          "誤差分析"
+        ],
+        "zh-CN": [
+          "情绪效价",
+          "文本分析",
+          "误差分析"
+        ],
+        "zh-TW": [
+          "情緒效價",
+          "文本分析",
+          "誤差分析"
+        ]
+      },
+      "updatedAt": "2026-12-26"
+    },
+    {
+      "id": "night-lights-regional-economic-measurement",
+      "category": "economics",
+      "stage": "proposal",
+      "title": {
+        "en": "Night lights and regional economic measurement",
+        "ja": "夜間光と地域経済の測定",
+        "zh-CN": "夜间灯光与区域经济测量",
+        "zh-TW": "夜間燈光與區域經濟測量"
+      },
+      "summary": {
+        "en": "Examine how satellite observations of night lights relate to regional economic indicators and what they can reveal about development disparities. Compare measures while considering the limits of using light as a proxy for economic activity.",
+        "ja": "衛星による夜間光の観測と地域経済指標の関係を調べ、地域間の発展格差を考えます。光を経済活動の代替指標として用いる限界に注意し、指標を比較します。",
+        "zh-CN": "研究卫星夜间灯光与区域经济指标的关系，探索区域发展差异。比较不同指标时，考虑灯光作为经济活动代理指标的局限。",
+        "zh-TW": "研究衛星夜間燈光與區域經濟指標的關係，探索區域發展差異。比較不同指標時，考慮燈光作為經濟活動代理指標的限制。"
+      },
+      "tags": {
+        "en": [
+          "Night lights",
+          "Regional economics",
+          "Measurement"
+        ],
+        "ja": [
+          "夜間光",
+          "地域経済",
+          "測定"
+        ],
+        "zh-CN": [
+          "夜间灯光",
+          "区域经济",
+          "测量"
+        ],
+        "zh-TW": [
+          "夜間燈光",
+          "區域經濟",
+          "測量"
+        ]
+      },
+      "updatedAt": "2026-12-26"
+    },
+    {
+      "id": "traffic-sign-recognition-robustness",
+      "category": "computing",
+      "stage": "proposal",
+      "title": {
+        "en": "Traffic sign recognition and robustness",
+        "ja": "交通標識の画像認識と頑健性",
+        "zh-CN": "交通标志识别与模型稳健性",
+        "zh-TW": "交通標誌辨識與模型穩健性"
+      },
+      "summary": {
+        "en": "Examine how image models recognize traffic signs under changing visibility and occlusion. Practice evaluating recognition errors and the limits of performance across conditions.",
+        "ja": "視界の変化や遮蔽がある状況で、画像モデルが交通標識をどう認識するかを調べます。認識誤りと、条件による性能の限界を評価します。",
+        "zh-CN": "研究图像模型在能见度变化和遮挡条件下如何识别交通标志，学习分析识别错误与不同条件下的性能局限。",
+        "zh-TW": "研究影像模型在能見度變化和遮擋條件下如何辨識交通標誌，學習分析辨識錯誤與不同條件下的效能限制。"
+      },
+      "tags": {
+        "en": [
+          "Traffic signs",
+          "Image recognition",
+          "Robustness"
+        ],
+        "ja": [
+          "交通標識",
+          "画像認識",
+          "頑健性"
+        ],
+        "zh-CN": [
+          "交通标志",
+          "图像识别",
+          "稳健性"
+        ],
+        "zh-TW": [
+          "交通標誌",
+          "影像辨識",
+          "穩健性"
+        ]
+      },
+      "updatedAt": "2026-12-26"
+    },
+    {
+      "id": "remote-robot-video-delay-prediction",
+      "category": "robotics",
+      "stage": "proposal",
+      "title": {
+        "en": "Video prediction for remote robot display delay",
+        "ja": "遠隔ロボットの表示遅延に向けた映像予測",
+        "zh-CN": "远程机器人画面延迟与视频预测",
+        "zh-TW": "遠端機器人畫面延遲與影片預測"
+      },
+      "summary": {
+        "en": "Examine whether predicted robot-arm frames better represent a later moment than an older displayed frame, considering motion errors and processing time. Offline image prediction alone does not establish improved remote operation or end-to-end latency.",
+        "ja": "ロボットアームの予測映像が、過去の表示映像より後の時点を適切に表せるかを、動作の誤差と処理時間に注意して調べます。映像のオフライン予測だけでは、遠隔操作の改善やシステム全体の遅延は確認できません。",
+        "zh-CN": "研究预测画面能否比旧画面更准确地呈现机械臂的后续状态，并分析运动误差与处理时间。离线画面预测本身不能证明远程操作得到改善或确定端到端延迟。",
+        "zh-TW": "研究預測畫面能否比舊畫面更準確地呈現機械臂的後續狀態，並分析運動誤差與處理時間。離線畫面預測本身不能證明遠端操作得到改善或確定端對端延遲。"
+      },
+      "tags": {
+        "en": [
+          "Robot arms",
+          "Video prediction",
+          "Delay"
+        ],
+        "ja": [
+          "ロボットアーム",
+          "映像予測",
+          "遅延"
+        ],
+        "zh-CN": [
+          "机械臂",
+          "视频预测",
+          "延迟"
+        ],
+        "zh-TW": [
+          "機械臂",
+          "影片預測",
+          "延遲"
+        ]
+      },
+      "updatedAt": "2026-12-26"
     }
   ],
   "honors": [
